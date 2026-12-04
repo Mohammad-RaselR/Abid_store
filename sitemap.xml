@@ -1,22 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://abidstore.com/</loc>
+    <loc>https://abidstore.site/</loc>
   </url>
   <url>
-    <loc>https://abidstore.com/about.html</loc>
+    <loc>https://abidstore.site/about.html</loc>
   </url>
   <url>
-    <loc>https://abidstore.com/shipping.html</loc>
+    <loc>https://abidstore.site/shipping.html</loc>
   </url>
   <url>
-    <loc>https://abidstore.com/privacy.html</loc>
+    <loc>https://abidstore.site/privacy.html</loc>
   </url>
   <url>
-    <loc>https://abidstore.com/terms.html</loc>
+    <loc>https://abidstore.site/terms.html</loc>
   </url>
   <url>
-    <loc>https://abidstore.com/contact.html</loc>
+    <loc>https://abidstore.site/Policy/policy.html</loc>
+  </url>
+  <url>
+    <loc>https://abidstore.site/Policy/term_condition.html</loc>
+  </url>
+  <url>
+    <loc>https://abidstore.site/contact.html</loc>
   </url>
 </urlset>
-

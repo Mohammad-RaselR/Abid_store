@@ -10,7 +10,7 @@
     registrationNo: "C-169387/2018",
     incorporationDate: "4 October 2018",
     registry: "Registrar of Joint Stock Companies and Firms (RJSC), Bangladesh",
-    email: "contact@abidstore.com",
+    email: "info@abidstore.site",
     phone: "",
     hours: "Saturday – Thursday, 10:00 AM – 8:00 PM (BST)",
     currencySymbol: "৳",
@@ -22,10 +22,12 @@
 
   AbidStore.PAGES = [
     { title: "Storefront & Catalog", url: "index.html", section: "Shop", keywords: "home catalog products store" },
-    { title: "About & Corporate Profile", url: "about.html", section: "Company", keywords: "about company incorporation rjsc address" },
+    { title: "About & Corporate Profile", url: "about.html", section: "Company", keywords: "about company incorporation rjsc address abidledger" },
     { title: "Shipping & Returns", url: "shipping.html", section: "Policies", keywords: "delivery courier dhaka cod returns refund" },
-    { title: "Privacy Policy", url: "privacy.html", section: "Legal", keywords: "privacy data customer order information" },
-    { title: "Terms & Conditions", url: "terms.html", section: "Legal", keywords: "terms conditions warranty law dhaka" },
+    { title: "Store Privacy Policy", url: "privacy.html", section: "Legal", keywords: "privacy data customer order information" },
+    { title: "Store Terms & Conditions", url: "terms.html", section: "Legal", keywords: "terms conditions warranty law dhaka" },
+    { title: "AbidLedger App Privacy Policy", url: "Policy/policy.html", section: "AbidLedger", keywords: "abidledger app mobile privacy policy ccpa gdpr" },
+    { title: "AbidLedger App Terms & Conditions", url: "Policy/term_condition.html", section: "AbidLedger", keywords: "abidledger app mobile terms conditions dsa" },
     { title: "Contact & Store Desk", url: "contact.html", section: "Support", keywords: "contact email address rajarbagh hours message" }
   ];
 
@@ -185,6 +187,10 @@
       return AbidStore.PRODUCTS.find(function (item) {
         return item.id === id;
       }) || null;
+    },
+    resolveUrl: function (relPath) {
+      const base = document.documentElement.getAttribute("data-base") || "";
+      return base + relPath;
     }
   };
 })(window);

@@ -3,7 +3,7 @@
 
   const AbidStore = global.AbidStore;
   const THEME_KEY = "abidstore_theme";
-  const { escapeHtml, formatBDT } = AbidStore.utils;
+  const { escapeHtml, formatBDT, resolveUrl } = AbidStore.utils;
 
   let toastTimer = null;
 
@@ -193,7 +193,7 @@
 
     matchedPages.forEach(function (pg) {
       rows.push(
-        '<a class="command-item" href="' + escapeHtml(pg.url) + '">' +
+        '<a class="command-item" href="' + escapeHtml(resolveUrl(pg.url)) + '">' +
         "  <span>" + escapeHtml(pg.title) + "</span>" +
         '  <span class="mono" style="font-size:0.75rem;color:var(--ink-muted);">' + escapeHtml(pg.section) + "</span>" +
         "</a>"
@@ -321,7 +321,7 @@
         if (AbidStore.catalog && document.getElementById("catalog-root")) {
           AbidStore.catalog.openProductModal(id);
         } else {
-          global.location.href = "index.html?product=" + encodeURIComponent(id);
+          global.location.href = resolveUrl("index.html?product=" + encodeURIComponent(id));
         }
       }
     });

@@ -5,7 +5,7 @@
   const STORAGE_KEY = "abidstore_bag_v1";
   const ZONE_KEY = "abidstore_zone_v1";
 
-  const { escapeHtml, formatBDT, findProduct } = AbidStore.utils;
+  const { escapeHtml, formatBDT, findProduct, resolveUrl } = AbidStore.utils;
 
   function loadBag() {
     try {
@@ -153,7 +153,7 @@
       if (!p) return "";
       return [
         '<div class="cart-item" data-cart-id="' + escapeHtml(p.id) + '">',
-        '  <div class="cart-thumb"><img src="' + escapeHtml(p.image) + '" alt="' + escapeHtml(p.name) + '"></div>',
+        '  <div class="cart-thumb"><img src="' + escapeHtml(resolveUrl(p.image)) + '" alt="' + escapeHtml(p.name) + '"></div>',
         "  <div>",
         '    <div style="font-weight:500;font-size:0.875rem;">' + escapeHtml(p.name) + "</div>",
         '    <div class="mono" style="font-size:0.75rem;color:var(--ink-muted);">' + escapeHtml(p.sku) + " · " + formatBDT(p.price) + "</div>",
